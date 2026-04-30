@@ -2,7 +2,7 @@
   Hi there, I'm Panupong Jaengaksorn 👋
 </h1>
 
-<h3 align="center">A Senior Full-Stack Developer | Architecting Scalable & High-Performance Backend Systems</h3>
+<h3 align="center">Strategic Full-Stack Developer & Architect | Building Scalable, Human-Centric Ecosystems</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/panupong-jaengaksorn" target="_blank">
@@ -18,22 +18,24 @@
 
 ---
 
-### 👨‍💻 About Me
+### 👨💻 About Me
 
-I'm a strategic Senior Full-Stack Developer based in Bangkok, Thailand 🇹🇭, with over 5 years of experience architecting and delivering robust, scalable solutions. My expertise spans e-commerce, travel technology, and media industries, with a proven track record of designing complex backend systems, including **high-performance APIs handling over 20,000 requests per second**. I thrive in complex, multi-team environments, transforming business requirements into functional, future-oriented systems that are not only powerful but also efficient and maintainable.
+I'm a **Strategic Full-Stack Developer and Systems Architect** based in Bangkok, Thailand 🇹🇭. With over 5 years of experience across e-commerce, travel tech, and media, I specialize in designing complex, high-throughput backend systems that perfectly align technical excellence with exceptional unit economics. I thrive on translating business complexity into elegant, future-oriented architectures.
 
-- 🔭 I’m currently building critical microservices and high-throughput ETL pipelines at **Ascend Commerce**.
-- 🌱 My core focus is designing resilient distributed systems using **Kafka**, **Temporal.io**, and **Kubernetes**.
-- 💬 Ask me about **Microservice vs. Monolith Architecture**, **Database Design**, or **Node.js Performance Tuning**.
+Beyond my enterprise role—where I engineer high-performance APIs handling **over 20,000 requests per second**—I am the **Founder of Puenbann Platform**. Puenbann is a deeply human-centric digital ecosystem built on a capital-efficient, Product-Led Growth (PLG) strategy. My mandate is to leverage ultra-lean, AI-native infrastructure to craft frictionless digital experiences that empower everyday users.
+
+- 🔭 I’m currently building critical microservices and high-throughput ETL pipelines at **Ascend Commerce**, while architecting and scaling the **Puenbann Platform** ecosystem.
+- 🌱 My core focus revolves around **Strategic IC Leadership**, **System Design**, and engineering resilient distributed systems using **Kafka**, **Temporal.io**, and **Serverless Edge Networks**.
+- 💬 Ask me about **Microservices vs. Monolith Architecture**, **High-Performance Node.js**, or **Tech-driven Unit Economics**.
 
 <br/>
 
 ### 🎯 Areas of Expertise
 
-- **Backend Architecture & Development:** Designing and building scalable microservices and robust monolithic systems using Node.js (NestJS, Express), PHP (Laravel), Go, and Python.
-- **Cloud & DevOps:** Deploying and managing applications on AWS and GCP, containerization with Docker, orchestration with Kubernetes, and network delivery with Cloudflare.
-- **Database Design & Management:** Expertise in SQL (PostgreSQL, MySQL, SQL Server) and NoSQL (MongoDB, DynamoDB) databases, ORMs like Prisma, and caching with Redis & Memcached.
-- **High-Performance Systems:** Engineering solutions for high-traffic environments, including data-intensive ETL pipelines, search with Solr/Elasticsearch, and low-latency APIs.
+- **Strategic Backend Architecture:** Designing scalable microservices and robust monolithic systems using Node.js (NestJS, Express), PHP (Laravel), Go, and Python, always prioritizing simplicity and long-term ROI.
+- **Cloud & Lean Operations:** Deploying ultra-lean, serverless edge infrastructure and managing applications on AWS, GCP, and Cloudflare. Expertise in containerization (Docker) and orchestration (Kubernetes).
+- **Data Engineering & Persistence:** Advanced SQL (PostgreSQL, MySQL) and NoSQL (MongoDB, DynamoDB) database design. Expertise in caching (Redis) and building data-intensive ETL pipelines.
+- **High-Performance Systems:** Engineering solutions for high-traffic environments, low-latency APIs, and implementing robust search functionality with Solr/Elasticsearch.
 
 ---
 
