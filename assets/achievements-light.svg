@@ -28,9 +28,9 @@
     <rect x="10" y="13" width="28" height="28" rx="7" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
     <text x="24" y="32" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#0969da">S</text>
     <text x="46" y="22" class="sans" font-size="11.5" font-weight="700" fill="#1f2328">Polyglot Craft</text>
-    <text x="46" y="36" class="mono" font-size="9.5" fill="#656d76">3+ langs · 10.2 MB code</text>
+    <text x="46" y="36" class="mono" font-size="9.5" fill="#656d76">3+ langs · 3.4 MB code</text>
     <rect x="46" y="44" width="140" height="4.5" rx="2.25" fill="#eaeef2"/>
-    <rect x="46" y="44" width="125" height="4.5" rx="2.25" fill="#0969da"/>
+    <rect x="46" y="44" width="42" height="4.5" rx="2.25" fill="#0969da"/>
   </g>
   <g transform="translate(18, 123)">
     <rect x="0" y="0" width="196" height="58" rx="8" fill="#f6f8fa" stroke="#e6ebf1" stroke-width="1"/>
