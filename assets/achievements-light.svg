@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="264" viewBox="0 0 440 264" role="img" aria-label="Engineering Achievements">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="439" height="263" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <g transform="translate(18, 17)">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="#656d76"><path d="M4.217 2.817A.75.75 0 0 1 4.956 2h6.088a.75.75 0 0 1 .739.817l-.14 1.683h2.107c.69 0 1.25.56 1.25 1.25v.5a3.75 3.75 0 0 1-3.133 3.7A4.006 4.006 0 0 1 8.75 11.93v1.57h2.5a.75.75 0 0 1 0 1.5h-6.5a.75.75 0 0 1 0-1.5h2.5v-1.57a4.006 4.006 0 0 1-3.117-1.98A3.75 3.75 0 0 1 1 6.25v-.5c0-.69.56-1.25 1.25-1.25h2.107l-.14-1.683ZM2.5 6.25a2.25 2.25 0 0 0 1.565 2.142L4.39 6H2.5v.25Zm9.11-.25.325 2.392A2.25 2.25 0 0 0 13.5 6.25V6h-1.89Z"/></svg>
+    <text x="23" y="12.5" class="sans" font-size="13.5" font-weight="600" fill="#1f2328">Engineering Achievements</text>
+  </g>
+  <g>
+    <rect x="300" y="15" width="122" height="20" rx="10" fill="#fff8c5"/>
+    <text x="361" y="28.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#9a6700">RANK S · BUILDER</text>
+  </g>
+  <line x1="18" y1="45" x2="422" y2="45" stroke="#e6ebf1" stroke-width="1"/>
+  
+  <g transform="translate(18, 57)">
+    <rect x="0" y="0" width="196" height="58" rx="8" fill="#f6f8fa" stroke="#e6ebf1" stroke-width="1"/>
+    <rect x="10" y="13" width="28" height="28" rx="7" fill="#fff8c5" stroke="#9a6700" stroke-width="1"/>
+    <text x="24" y="32" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#9a6700">S</text>
+    <text x="46" y="22" class="sans" font-size="11.5" font-weight="700" fill="#1f2328">Package Shipper</text>
+    <text x="46" y="36" class="mono" font-size="9.5" fill="#656d76">2.1k npm dl · 3 pkgs</text>
+    <rect x="46" y="44" width="140" height="4.5" rx="2.25" fill="#eaeef2"/>
+    <rect x="46" y="44" width="120" height="4.5" rx="2.25" fill="#9a6700"/>
+  </g>
+  <g transform="translate(226, 57)">
+    <rect x="0" y="0" width="196" height="58" rx="8" fill="#f6f8fa" stroke="#e6ebf1" stroke-width="1"/>
+    <rect x="10" y="13" width="28" height="28" rx="7" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+    <text x="24" y="32" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#0969da">S</text>
+    <text x="46" y="22" class="sans" font-size="11.5" font-weight="700" fill="#1f2328">Polyglot Craft</text>
+    <text x="46" y="36" class="mono" font-size="9.5" fill="#656d76">3+ langs · 10.2 MB code</text>
+    <rect x="46" y="44" width="140" height="4.5" rx="2.25" fill="#eaeef2"/>
+    <rect x="46" y="44" width="125" height="4.5" rx="2.25" fill="#0969da"/>
+  </g>
+  <g transform="translate(18, 123)">
+    <rect x="0" y="0" width="196" height="58" rx="8" fill="#f6f8fa" stroke="#e6ebf1" stroke-width="1"/>
+    <rect x="10" y="13" width="28" height="28" rx="7" fill="#dafbe1" stroke="#1a7f37" stroke-width="1"/>
+    <text x="24" y="32" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#1a7f37">A</text>
+    <text x="46" y="22" class="sans" font-size="11.5" font-weight="700" fill="#1f2328">Systems Lab</text>
+    <text x="46" y="36" class="mono" font-size="9.5" fill="#656d76">Concurrency &amp; MVS</text>
+    <rect x="46" y="44" width="140" height="4.5" rx="2.25" fill="#eaeef2"/>
+    <rect x="46" y="44" width="115" height="4.5" rx="2.25" fill="#1a7f37"/>
+  </g>
+  <g transform="translate(226, 123)">
+    <rect x="0" y="0" width="196" height="58" rx="8" fill="#f6f8fa" stroke="#e6ebf1" stroke-width="1"/>
+    <rect x="10" y="13" width="28" height="28" rx="7" fill="#fbefff" stroke="#8250df" stroke-width="1"/>
+    <text x="24" y="32" text-anchor="middle" class="mono" font-size="13.5" font-weight="800" fill="#8250df">A</text>
+    <text x="46" y="22" class="sans" font-size="11.5" font-weight="700" fill="#1f2328">Agent Builder</text>
+    <text x="46" y="36" class="mono" font-size="9.5" fill="#656d76">AI Rules &amp; CLI Tools</text>
+    <rect x="46" y="44" width="140" height="4.5" rx="2.25" fill="#eaeef2"/>
+    <rect x="46" y="44" width="109" height="4.5" rx="2.25" fill="#8250df"/>
+  </g>
+  <g transform="translate(18, 193)">
+    <rect x="0" y="0" width="404" height="55" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-dasharray="3 3" stroke-width="1"/>
+    <text x="12" y="16" class="mono" font-size="9.5" font-weight="700" fill="#9a6700">DAILY DEV FORTUNE</text>
+    <text x="392" y="16" text-anchor="end" class="mono" font-size="9" fill="#8c959f">2026-12-21</text>
+    <text x="12" y="32" class="mono" font-size="10.2" fill="#1f2328">Zero-dependency tools age like cast iron; frameworks age</text>
+    <text x="12" y="46" class="mono" font-size="10.2" fill="#1f2328">like milk.</text>
+  </g>
+</svg>
